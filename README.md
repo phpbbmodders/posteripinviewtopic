@@ -12,14 +12,11 @@ Allows moderators and administrators to view the IP of the poster when viewing a
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center"><a href="docs/images/screenshots/posteripinviewtopic-viewtopic.png"><img src="docs/images/screenshots/posteripinviewtopic-viewtopic.png" width="440" height="46" alt="A post's profile column showing the poster's IP address"></a><br>The IP address in the post's profile column</td>
-    <td align="center"><a href="docs/images/screenshots/posteripinviewtopic-lookup.png"><img src="docs/images/screenshots/posteripinviewtopic-lookup.png" width="440" height="309" alt="The IP lookup popup over a topic, listing country, region, city and provider"></a><br>The lookup popup</td>
-  </tr>
-</table>
+<a href="docs/images/screenshots/posteripinviewtopic-viewtopic.png"><img src="docs/images/screenshots/posteripinviewtopic-viewtopic.png" alt="A post's profile column showing the poster's IP address" width="640" height="67"></a>
 
-Click a screenshot for the full size.
+<a href="docs/images/screenshots/posteripinviewtopic-lookup.png"><img src="docs/images/screenshots/posteripinviewtopic-lookup.png" alt="The IP lookup popup over a topic, listing country, region and city" width="640" height="450"></a>
+
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
 
 ## Requirements
 
