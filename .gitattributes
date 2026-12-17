@@ -18,4 +18,4 @@ phpunit.xml.*	export-ignore
 scripts/		export-ignore
 tests/			export-ignore
 README.md		export-ignore
-docs/images/	export-ignore
+docs/	export-ignore
